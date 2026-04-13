@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<title>INOVA-PROD</title>
+
+<link rel="stylesheet" href="style.css">
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+
+<body>
+
+<header>
+<h1>INOVA-PROD</h1>
+<p>Gestão Inteligente do Ciclo de Vida de Produtos</p>
+</header>
+
+<div class="container">
+
+<div class="top-section">
+
+<div class="card">
+<h2>Cadastrar Nova Ideia</h2>
+
+<input type="text" id="nomeProduto" placeholder="Nome do Produto">
+<input type="text" id="responsavel" placeholder="Responsável">
+<textarea id="descricao" placeholder="Descrição"></textarea>
+
+<button onclick="cadastrarIdeia()">Cadastrar</button>
+
+</div>
+
+<div class="card dashboard">
+
+<h2>Dashboard Estratégico</h2>
+
+<p>Total: <span id="totalProdutos">0</span></p>
+<p>Em Processo: <span id="emProcesso">0</span></p>
+<p>Aprovados: <span id="aprovados">0</span></p>
+<p>Descartados: <span id="descartados">0</span></p>
+
+</div>
+
+</div>
+
+<div class="card">
+
+<h2>Dashboard Analítico</h2>
+<canvas id="graficoFunil"></canvas>
+
+</div>
+
+<div class="lista-container">
+
+<div class="card">
+<h2>📂 Em Processo</h2>
+<ul id="listaProcesso"></ul>
+</div>
+
+<div class="card">
+<h2>✅ Aprovados</h2>
+<ul id="listaAprovados"></ul>
+</div>
+
+<div class="card">
+<h2>❌ Descartados</h2>
+<ul id="listaDescartados"></ul>
+</div>
+
+</div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
